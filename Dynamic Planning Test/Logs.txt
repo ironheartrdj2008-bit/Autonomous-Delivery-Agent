@@ -1,0 +1,43 @@
+This file show the logs of the dynamic planning algorithm 
+
+--- Starting Dynamic Simulation ---
+
+--- Step 1 ---
+Agent moving from (0, 0) to (0, 1).
+Obstacle moved to (2, 2).
+
+--- Step 2 ---
+Agent moving from (0, 1) to (0, 2).
+Obstacle moved to (2, 1).
+
+--- Step 3 ---
+Agent moving from (0, 2) to (0, 3).
+Obstacle moved to (1, 3).
+
+--- Step 4 ---
+Agent moving from (0, 3) to (0, 4).
+Obstacle moved to (0, 3).
+
+--- Step 5 ---
+Agent moving from (0, 4) to (0, 5).
+Obstacle moved to (1, 3).
+
+--- Step 6 ---
+Agent moving from (0, 5) to (1, 5).
+Obstacle moved to (0, 3).
+
+--- Step 7 ---
+Agent moving from (1, 5) to (2, 5).
+Obstacle moved to (0, 4).
+
+--- Step 8 ---
+Agent moving from (2, 5) to (3, 5).
+Obstacle moved to (1, 4).
+
+--- Step 9 ---
+Agent moving from (3, 5) to (4, 5).
+Obstacle moved to (0, 4).
+
+--- Step 10 ---
+Agent moving from (4, 5) to (5, 5).
+Agent reached destination!
